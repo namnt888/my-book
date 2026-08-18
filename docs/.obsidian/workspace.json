@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "71be9533e7479ac9",
+    "type": "split",
+    "children": [
+      {
+        "id": "2b84a98c162bf1a1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "912aaef4d0bcba16",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c61b367e98d963a4",
+    "type": "split",
+    "children": [
+      {
+        "id": "4fe624bb9a2107eb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2ce765bc1fcffb38",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f7d69c3f6ef8311f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1e70c21d0d0a3c8b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "730e7f081f263faa",
+    "type": "split",
+    "children": [
+      {
+        "id": "babb0f2900b3a184",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b195e5136b360f9a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "bc98fe10f931170c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "55cfb70fb922ebea",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b0e8c705bab6844a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "9e4e9bf9e63d9ea2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "912aaef4d0bcba16",
+  "lastOpenFiles": [
+    "08-Prompt-Templates/01-Kho-Prompt-AI-New-Chat.md",
+    "07-Hoc-Tieng-Anh-QA/01-Tu-Vung-Mindmap-Hang-Ngay.md",
+    "06-Phong-Van-Senior-QA/01-50-Cau-Hoi-Phong-Van-Senior.md",
+    "04-API-Testing/01-Kiem-Thu-REST-API-Va-Schema.md",
+    "03-Viet-File-BDD/01-Huong-Dan-Gherkin-Va-AI-Prompt.md",
+    "02-Trick-Va-Tips/01-Cheatsheet-Locators-Va-Debug.md",
+    "01-Bai-Hoc-Playwright/02-TypeScript-Cho-QA.md",
+    "01-Bai-Hoc-Playwright/01-Playwright-Co-Ban-Tu-Zero.md",
+    "00-dashboard/dashboard.md",
+    "06-interview-prep/01-senior-qa-interview-vault.md",
+    "06-Phong-Van-Senior-QA/02-Bi-Quyet-Tra-Loi-STAR-Va-Behavioral.md",
+    "02-Trick-Va-Tips/02-Chuan-Cau-Truc-Thu-Muc-Playwright.md",
+    "08-Prompt-Templates/01-New-Chat-Quickstart-Prompt.md",
+    "08-Prompt-Templates",
+    "01-Bai-Hoc-Playwright/Bai-01-Playwright-Co-Ban-Tu-Zero.md",
+    "00-Progress-Tracker.md",
+    "05-DevOps-CI-CD-Va-k6/Tich-Hop-Jira-Cap-Nhat-Ket-Qua-Test.md",
+    "08-Quiz-Kiem-Tra-Kien-Thuc/01-Quiz-Playwright-TypeScript.md",
+    "01-Bai-Hoc-Playwright/Quiz-Kiem-Tra-Kien-Thuc-Day-01.md",
+    "08-Quiz-Kiem-Tra-Kien-Thuc",
+    "01-Bai-Hoc-Playwright/Bai-03-Page-Object-Model-POM.md",
+    "01-playwright-mastery/02-typescript-for-qa.md",
+    "01-Bai-Hoc-Playwright/Bai-02-TypeScript-Cho-QA.md",
+    "07-Hoc-Tieng-Anh-QA/Tu-Vung-Mindmap-Hang-Ngay.md",
+    "07-Hoc-Tieng-Anh-QA",
+    "06-Phong-Van-Senior-QA/50-Cau-Hoi-Phong-Van-Senior.md",
+    "06-Phong-Van-Senior-QA",
+    "05-DevOps-CI-CD-Va-k6/Kiem-Thu-Hieu-Nang-k6.md",
+    "05-DevOps-CI-CD-Va-k6/GitHub-Actions-Quality-Gates.md",
+    "05-DevOps-CI-CD-Va-k6",
+    "04-API-Testing/Kiem-Thu-REST-API-Va-Schema.md",
+    "04-API-Testing",
+    "03-Viet-File-BDD",
+    "02-Trick-Va-Tips",
+    "01-Bai-Hoc-Playwright",
+    "07-english-for-qa"
+  ]
+}
